@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Short Fuse: a 1930s cartoon boss rush</title>
+<meta name="description" content="Short Fuse is a 1930s-cartoon boss rush. Play Pavio, a hot-headed young lamplighter: parry the stolen blue flames, heat up your boiler and win back the light of Caldeira. Wishlist on Steam.">
+<meta property="og:title" content="Short Fuse: a 1930s cartoon boss rush">
+<meta property="og:description" content="Ten bosses. One very short fuse. Wishlist on Steam.">
+<meta property="og:image" content="img/og.jpg">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon.png">
+<style>
+@font-face{font-family:"Alfa Slab One";src:url(media/AlfaSlabOne-Regular.ttf) format("truetype");font-display:swap}
+@font-face{font-family:"Bitter";src:url(media/Bitter-Variable.ttf) format("truetype");font-weight:100 900;font-display:swap}
+:root{--paper:#efe3c8;--paper-dark:#e2d1ab;--ink:#231a14;--ink-soft:#5a4a3c;--red:#c8302b;--red-dark:#8f1f1b;--blue:#3d8bd9;--night:#17110d}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.6 "Bitter",Georgia,serif}
+a{color:var(--red-dark)}
+h1,h2,h3{font-family:"Alfa Slab One",Georgia,serif;font-weight:400;line-height:1.15;margin:0 0 .5em}
+h2{font-size:clamp(28px,4vw,40px);color:var(--red)}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:10;background:var(--night);color:var(--paper)}
+nav .wrap{display:flex;align-items:center;gap:20px;height:56px}
+nav .brand{font-family:"Alfa Slab One";color:var(--red);font-size:22px;text-decoration:none;margin-right:auto}
+nav a{color:var(--paper);text-decoration:none;font-size:16px}
+nav a:hover{color:#fff}
+nav .cta{background:var(--red);padding:6px 14px;border-radius:4px}
+.hero{background:url(img/hero.jpg) center 30%/cover no-repeat;aspect-ratio:16/7;max-height:620px;width:100%}
+.intro{background:var(--night);color:var(--paper);padding:32px 0 44px;border-bottom:6px solid var(--red)}
+.intro .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:20px 40px}
+.intro img.logo{width:min(420px,80vw);display:block}
+.intro p{font-size:clamp(17px,2vw,21px);max-width:520px;margin:0;flex:1 1 300px}
+.intro .btn{flex:0 0 auto}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--red);color:#fff;text-decoration:none;font-family:"Alfa Slab One";font-size:22px;padding:14px 28px;border-radius:6px;box-shadow:0 5px 0 var(--red-dark);transition:transform .08s}
+.btn:hover{transform:translateY(-2px)}
+.btn small{font-family:"Bitter";font-size:14px;opacity:.85}
+.btn.ghost{background:transparent;border:2px solid var(--paper);box-shadow:none;font-size:18px;padding:12px 22px}
+section{padding:72px 0}
+section.dark{background:var(--night);color:var(--paper)}
+section.alt{background:var(--paper-dark)}
+.video{aspect-ratio:16/9;width:100%;background:#000;border:4px solid var(--ink);border-radius:6px;display:block}
+.cols{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:start}
+.features{list-style:none;padding:0;margin:0}
+.features li{padding:10px 0 10px 34px;position:relative;border-bottom:1px dashed rgba(35,26,20,.25)}
+.features li::before{content:"";position:absolute;left:4px;top:18px;width:14px;height:20px;background:radial-gradient(ellipse at 50% 70%,#bfe0ff 10%,var(--blue) 45%,transparent 70%);border-radius:50% 50% 45% 45%/60% 60% 40% 40%}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.gallery figure{margin:0}
+.gallery a{display:block;border:3px solid var(--ink);border-radius:4px;overflow:hidden}
+.gallery img{width:100%;display:block;aspect-ratio:16/9;object-fit:cover;transition:transform .2s}
+.gallery a:hover img{transform:scale(1.03)}
+.gallery figcaption{font-size:15px;color:var(--ink-soft);margin-top:6px}
+table.facts{width:100%;border-collapse:collapse;font-size:16px}
+table.facts th{text-align:left;width:34%;padding:8px 12px 8px 0;vertical-align:top;color:var(--ink-soft);font-weight:600}
+table.facts td{padding:8px 0}
+table.facts tr{border-bottom:1px solid rgba(35,26,20,.15)}
+.press h3{font-size:22px;margin-top:28px}
+.downloads{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
+.downloads a{background:var(--ink);color:var(--paper);text-decoration:none;padding:10px 16px;border-radius:4px;font-size:16px}
+.final{text-align:center}
+.final p{max-width:600px;margin:0 auto 28px}
+.socials{display:flex;justify-content:center;gap:24px;margin-top:28px}
+.socials a{color:var(--paper)}
+footer{background:#0e0a08;color:#9c8b78;font-size:14px;padding:24px 0;text-align:center}
+@media (max-width:800px){.cols{grid-template-columns:1fr}nav a:not(.brand):not(.cta){display:none}section{padding:48px 0}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="brand" href="#top">Short Fuse</a>
+  <a href="#trailer">Trailer</a>
+  <a href="#about">About</a>
+  <a href="#screens">Screenshots</a>
+  <a href="#press">Press kit</a>
+  <a class="cta" href="https://store.steampowered.com/app/5664050/Short_Fuse/?utm_source=site&amp;utm_medium=referral&amp;utm_campaign=base&amp;utm_content=nav">Wishlist</a>
+</div></nav>
+
+<div class="hero" id="top" role="img" aria-label="Pavio, a young lamplighter, shoots a flame from his brass staff at Baron Soot, a smoke figure holding caged blue flames over the rooftops"></div>
+<header class="intro"><div class="wrap">
+  <img class="logo" src="img/logo.png" alt="Short Fuse">
+  <p>A 1930s-cartoon boss rush. Ten bosses stole the city's flames. You have a brass staff and a very short fuse.</p>
+  <a class="btn" href="https://store.steampowered.com/app/5664050/Short_Fuse/?utm_source=site&amp;utm_medium=referral&amp;utm_campaign=base&amp;utm_content=hero">Wishlist on Steam <small>Q3 2027</small></a>
+</div></header>
+
+<section class="dark" id="trailer"><div class="wrap">
+  <h2>Trailer</h2>
+  <video class="video" src="media/trailer.mp4" poster="img/trailer_poster.jpg" controls preload="none" playsinline></video>
+</div></section>
+
+<section id="about"><div class="wrap cols">
+  <div>
+    <h2>Bring the light back home</h2>
+    <p><strong>Caldeira used to be the brightest city in the valley.</strong> Every night, the Lume family of lamplighters lit every street lamp in town. Then Baron Soot arrived with his Eternal Furnace, and the flames started disappearing. A stolen flame burns blue.</p>
+    <p>You are <strong>Pavio</strong>, a young lamplighter with a very short fuse and a flaming brass staff. Armed with Grandpa Lume's spark tonic, take on the Baron's ten bosses, win back the stolen flames and watch the city light up again, street by street.</p>
+    <p>Anything burning <strong>blue</strong> can be parried back, and every parry heats up your <strong>boiler</strong>. Spend that heat on EX attacks, or let it max out and turn <strong>Incandescent</strong>. Win a fight and you make the newspaper's front page.</p>
+  </div>
+  <ul class="features">
+    <li><strong>10 boss fights</strong> across five districts, each boss with its own personality</li>
+    <li><strong>Parry the blue flames</strong> and turn them back on their owner</li>
+    <li><strong>Heat gauge:</strong> spend it on EX attacks or go Incandescent</li>
+    <li><strong>5 fuels</strong> (Match, Kerosene, Gunpowder, Coal, Magnesium) plus charms</li>
+    <li><strong>Easy, Normal and Hard</strong>, grades, tokens and a shop</li>
+    <li><strong>51 achievements</strong> and a front page for every victory</li>
+    <li>Full controller support, remappable controls, <strong>10 languages</strong></li>
+  </ul>
+</div></section>
+
+<section class="alt" id="screens"><div class="wrap">
+  <h2>Screenshots</h2>
+  <div class="gallery">
+    <figure><a href="img/04_baron.jpg"><img src="img/04_baron.jpg" alt="Pavio on an iron catwalk over a sea of fire, facing Baron Soot, a giant smoke skull, with a caged blue flame above" loading="lazy"></a><figcaption>Baron Soot, owner of the Eternal Furnace.</figcaption></figure>
+    <figure><a href="img/02_cranes_merged.jpg"><img src="img/02_cranes_merged.jpg" alt="Two crane operator sisters in one cabin on a dock crane, dropping shipping containers" loading="lazy"></a><figcaption>The crane sisters, gossiping on the docks.</figcaption></figure>
+    <figure><a href="img/03_foundry.jpg"><img src="img/03_foundry.jpg" alt="A round red furnace boss pouring molten metal in a dark foundry" loading="lazy"></a><figcaption>The foundry, where the molten metal never stops.</figcaption></figure>
+    <figure><a href="img/06_train.jpg"><img src="img/06_train.jpg" alt="Pavio running ahead of an angry red steam locomotive across a smoky industrial landscape" loading="lazy"></a><figcaption>The train that never stops.</figcaption></figure>
+    <figure><a href="img/07_vault.jpg"><img src="img/07_vault.jpg" alt="A green safe boss in a marble bank vault behind red laser bars" loading="lazy"></a><figcaption>The bank vault and its very grumpy safe.</figcaption></figure>
+    <figure><a href="img/05_clock.jpg"><img src="img/05_clock.jpg" alt="A giant clock face and brass gears on a stage, with a mustached clock character" loading="lazy"></a><figcaption>The clock tower, where every second counts.</figcaption></figure>
+    <figure><a href="img/09_cinema.jpg"><img src="img/09_cinema.jpg" alt="A film projector boss in an old theater, shooting at Pavio in front of a torn screen" loading="lazy"></a><figcaption>The picture palace and its projector.</figcaption></figure>
+    <figure><a href="img/08_ferrolho.jpg"><img src="img/08_ferrolho.jpg" alt="Captain Ferrolho, a grumpy red tugboat, puffing smoke at the docks" loading="lazy"></a><figcaption>Captain Ferrolho, a grumpy tugboat.</figcaption></figure>
+    <figure><a href="img/10_map.jpg"><img src="img/10_map.jpg" alt="The city map of Caldeira at night, with stars marking conquered bosses" loading="lazy"></a><figcaption>The city map, a star for every boss you conquer.</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="press" id="press"><div class="wrap cols">
+  <div>
+    <h2>Press kit</h2>
+    <h3>Short description</h3>
+    <p>Short Fuse is a 1930s-cartoon boss rush where you play a hot-headed young lamplighter. Parry the stolen blue flames, heat up your boiler and win back the light of Caldeira, one boss at a time.</p>
+    <h3>AI disclosure</h3>
+    <p>Illustrations, character sprites, backgrounds, music and sound effects were created with the help of AI tools, then selected, edited and assembled by the developer. Code and texts were written with the help of AI assistants. Design, boss roster, tuning and creative direction are the developer's. No AI content is generated while the game is running.</p>
+    <h3>Usage</h3>
+    <p>Press and creators are welcome to use the screenshots, art and trailer in coverage and videos.</p>
+    <div class="downloads">
+      <a href="presskit/short_fuse_presskit.zip">Download screenshots + logo + art (ZIP, 36 MB)</a>
+      <a href="img/logo.png" download>Logo (PNG)</a>
+      <a href="media/trailer.mp4" download>Trailer (MP4, 720p)</a>
+    </div>
+  </div>
+  <div>
+    <h3>Factsheet</h3>
+    <table class="facts">
+      <tr><th>Game</th><td>Short Fuse</td></tr>
+      <tr><th>Genre</th><td>2D boss rush (shoot, dash, parry)</td></tr>
+      <tr><th>Developer</th><td>Solo developer, Brazil</td></tr>
+      <tr><th>Release</th><td>Q3 2027</td></tr>
+      <tr><th>Platform</th><td>PC (Steam)</td></tr>
+      <tr><th>Languages</th><td>English, Brazilian Portuguese, Spanish, French, German, Italian, Russian, Japanese, Korean, Simplified Chinese</td></tr>
+      <tr><th>Controls</th><td>Full controller support, remappable</td></tr>
+      <tr><th>Accessibility</th><td>Screen shake option, reduced flashing</td></tr>
+      <tr><th>Steam</th><td><a href="https://store.steampowered.com/app/5664050/Short_Fuse/?utm_source=presskit&amp;utm_medium=press&amp;utm_campaign=base">store.steampowered.com/app/5664050</a></td></tr>
+      <tr><th>Press contact</th><td><a href="mailto:short.fuse347@gmail.com">short.fuse347@gmail.com</a></td></tr>
+    </table>
+  </div>
+</div></section>
+
+<section class="dark final"><div class="wrap">
+  <h2>Wishlist Short Fuse</h2>
+  <p>A wishlist is the best way to help a solo game. Steam will let you know the moment it launches.</p>
+  <a class="btn" href="https://store.steampowered.com/app/5664050/Short_Fuse/?utm_source=site&amp;utm_medium=referral&amp;utm_campaign=base&amp;utm_content=footer">Wishlist on Steam</a>
+  <div class="socials">
+    <a href="https://bsky.app/profile/shortfusegame.bsky.social">Bluesky</a>
+    <a href="https://x.com/shortfuse_game">X</a>
+    <a href="https://www.youtube.com/@shortfuse_game">YouTube</a>
+  </div>
+</div></section>
+
+<footer>Short Fuse © 2026. Steam and the Steam logo are trademarks of Valve Corporation.</footer>
+</body>
+</html>
