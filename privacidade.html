@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Short Fuse demo: privacy</title>
+<link rel="icon" href="img/icon.png">
+<style>
+@font-face{font-family:"Alfa Slab One";src:url(media/AlfaSlabOne-Regular.ttf) format("truetype");font-display:swap}
+@font-face{font-family:"Bitter";src:url(media/Bitter-Variable.ttf) format("truetype");font-weight:100 900;font-display:swap}
+:root{--paper:#efe3c8;--ink:#231a14;--red:#c8302b;--red-dark:#8f1f1b;--night:#17110d}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.6 "Bitter",Georgia,serif}
+a{color:var(--red-dark)}
+h1,h2{font-family:"Alfa Slab One",Georgia,serif;font-weight:400;line-height:1.15;margin:1.2em 0 .4em;color:var(--red)}
+h1{font-size:clamp(28px,4vw,40px)}
+h2{font-size:22px}
+nav{background:var(--night);padding:12px 24px}
+nav a{font-family:"Alfa Slab One",Georgia,serif;color:var(--red);font-size:22px;text-decoration:none}
+main{max-width:720px;margin:0 auto;padding:16px 24px 48px}
+hr{margin:40px 0;border:0;border-top:3px solid var(--red)}
+footer{background:#0e0a08;color:#9c8b78;font-size:14px;padding:24px;text-align:center}
+</style>
+</head>
+<body>
+<nav><a href="./">Short Fuse</a></nav>
+<main>
+<h1>Short Fuse demo: play statistics</h1>
+<p>The demo sends statistics about how it is played, so we can find where players get stuck or give up.</p>
+<h2>What is sent</h2>
+<p>Screens visited, tutorial steps, fights started, won, lost, retried or left (boss, time, attempt, difficulty,
+rank, how far you got), options changed, clicks on the wishlist button, when and where the game was closed, game version, whether it
+runs through Steam, language, screen resolution, operating system and whether a controller is connected.</p>
+<p>Each installation gets a random code. We do not send your name, e-mail, Steam ID, computer name or files.</p>
+<h2>Where it goes</h2>
+<p>The data goes through Cloudflare, which checks it, to PostHog's servers in the European Union. Like any internet
+connection, it reveals your IP address to Cloudflare, which uses it only to limit abuse. We do not store it or pass
+it on. The random code is still considered pseudonymous personal data under laws such as the GDPR and the LGPD.</p>
+<h2>Turning it off</h2>
+<p>In the game, go to Options and set <em>Anonymous statistics</em> to <em>Off</em>. Nothing else is sent, and the
+random code and anything waiting to be sent are deleted from your computer. On first launch nothing is sent until you
+leave the main menu or close the game.</p>
+<p>Questions or deletion requests: write to <a href="mailto:short.fuse347@gmail.com">short.fuse347@gmail.com</a>. To have your data deleted, send the code in the file
+<code>telemetry_id.txt</code> (in the game's save folder) before turning statistics off.</p>
+
+<hr>
+
+<div lang="pt-BR">
+<h1>Demo do Short Fuse: estatísticas de jogo</h1>
+<p>A demo envia estatísticas de como é jogada, para descobrirmos onde os jogadores travam ou desistem.</p>
+<h2>O que é enviado</h2>
+<p>Telas visitadas, passos do treino, lutas começadas, vencidas, perdidas, repetidas ou abandonadas (chefe, tempo,
+tentativa, dificuldade, nota, até onde você chegou), opções alteradas, cliques no botão da lista de desejos, quando e onde o jogo foi
+fechado, versão, se roda pela Steam, idioma, resolução da tela, sistema e se há controle conectado.</p>
+<p>Cada instalação recebe um código aleatório. Não enviamos nome, e-mail, Steam ID, nome do computador nem
+arquivos.</p>
+<h2>Para onde vai</h2>
+<p>Os dados passam pela Cloudflare, que os confere, e vão para os servidores do PostHog na União Europeia. Como em
+qualquer conexão, seu endereço IP chega à Cloudflare, que o usa só para limitar abuso. Não o guardamos nem o
+repassamos. O código aleatório ainda conta como dado pessoal pseudônimo por leis como a LGPD e a GDPR.</p>
+<h2>Como desligar</h2>
+<p>No jogo, em Opções, deixe <em>Estatísticas anônimas</em> em <em>Desligado</em>. Nada mais é enviado, e o código e
+o que estava na fila são apagados do seu computador. Na primeira abertura nada é enviado até você sair do menu
+principal ou fechar o jogo.</p>
+<p>Dúvidas ou pedidos de exclusão: escreva para <a href="mailto:short.fuse347@gmail.com">short.fuse347@gmail.com</a>. Para apagar seus dados, mande o código do arquivo
+<code>telemetry_id.txt</code> (na pasta de save do jogo) antes de desligar as estatísticas.</p>
+</div>
+</main>
+<footer>Short Fuse © 2026</footer>
+</body>
+</html>
